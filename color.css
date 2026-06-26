@@ -1,0 +1,49 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 { color: red; }
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-size: 16px;
+    background-color: white;
+}
+
+th, td {
+    border: 2px solid black;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+th { background-color: burlywood; }
+
+.day { font-weight: bold; }
+
+.monday    { background-color: #ffadad; }
+.tuesday   { background-color: #ffd6a5; }
+.wednesday { background-color: #fdffb6; }
+.thursday  { background-color: #caffbf; }
+.friday    { background-color: #9bf6ff; }
+.saturday  { background-color: #bdb2ff; }
+
+.php  { background-color: yellow; }
+.ada  { background-color: lightgreen; }
+.cn   { background-color: cadetblue; color: white; }
+.da   { background-color: lightsalmon; }
+.js   { background-color: lightgray; }
+.lab  { background-color: lightpink; }
+
+.break, .lunch {
+    background-color: aqua;
+    font-weight: bold;
+}
+
+.holiday {
+    background-color: palevioletred;
+    color: white;
+    font-weight: bold;
+}
